@@ -1,2 +1,2 @@
-# SILVINDER-KAUR
-Btech in Mathematics and Computing
+# SILVINDER KAUR
+BTech in Mathematics and Computing
